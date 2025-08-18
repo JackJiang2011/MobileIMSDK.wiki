@@ -16,3 +16,9 @@
 :heart: <b>最新动态：</b>[鸿蒙Next端](https://github.com/JackJiang2011/MobileIMSDK/issues/34)已发布。基于MobileIMSDK的鸿蒙Next端IM产品[RainbowTalk](http://www.52im.net/thread-4822-1-1.html)已发布。 :heart:
 
 </div>
+
+[🔥 应用案例1：RainbowChat即时通讯IM产品](https://github.com/JackJiang2011/MobileIMSDK/wiki/%F0%9F%94%A5-%E5%BA%94%E7%94%A8%E6%A1%88%E4%BE%8B1%EF%BC%9ARainbowChat%E5%8D%B3%E6%97%B6%E9%80%9A%E8%AE%AFIM%E4%BA%A7%E5%93%81)
+
+[🔥 应用案例2：鸿蒙NEXT端IM产品RainbowTalk](https://github.com/JackJiang2011/MobileIMSDK/wiki/%F0%9F%94%A5-%E5%BA%94%E7%94%A8%E6%A1%88%E4%BE%8B2%EF%BC%9A%E9%B8%BF%E8%92%99NEXT%E7%AB%AFIM%E4%BA%A7%E5%93%81RainbowTalk)
+
+[🔥 应用案例3：Web网页端IM产品RainbowChat‐Web](https://github.com/JackJiang2011/MobileIMSDK/wiki/%F0%9F%94%A5-%E5%BA%94%E7%94%A8%E6%A1%88%E4%BE%8B3%EF%BC%9AWeb%E7%BD%91%E9%A1%B5%E7%AB%AFIM%E4%BA%A7%E5%93%81RainbowChat%E2%80%90Web)
