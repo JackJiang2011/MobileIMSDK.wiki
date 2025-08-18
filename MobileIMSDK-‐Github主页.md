@@ -1,6 +1,6 @@
 <div align="center">
     <a href="http://www.52im.net/thread-52-1-1.html">
-    <img src="preview/more_screenshots/others/github_header_logo_h_big2025.png" width="420" alt="MobileIMSDK logo">
+    <img src="http://jackimgs.52im.net/images/mobileimsdk/preview/more_screenshots/others/github_header_logo_h_big2025.png" width="420" alt="MobileIMSDK logo">
     </a>
 
 [![GitHub stars](https://img.shields.io/github/stars/JackJiang2011/MobileIMSDK.svg?style=social&label=Stars)](https://github.com/JackJiang2011/MobileIMSDK)
