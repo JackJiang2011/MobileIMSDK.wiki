@@ -17,6 +17,7 @@
 
 </div>
 
+
 [🔥 应用案例1：RainbowChat即时通讯IM产品](https://github.com/JackJiang2011/MobileIMSDK/wiki/%F0%9F%94%A5-%E5%BA%94%E7%94%A8%E6%A1%88%E4%BE%8B1%EF%BC%9ARainbowChat%E5%8D%B3%E6%97%B6%E9%80%9A%E8%AE%AFIM%E4%BA%A7%E5%93%81)
 
 [🔥 应用案例2：鸿蒙NEXT端IM产品RainbowTalk](https://github.com/JackJiang2011/MobileIMSDK/wiki/%F0%9F%94%A5-%E5%BA%94%E7%94%A8%E6%A1%88%E4%BE%8B2%EF%BC%9A%E9%B8%BF%E8%92%99NEXT%E7%AB%AFIM%E4%BA%A7%E5%93%81RainbowTalk)
