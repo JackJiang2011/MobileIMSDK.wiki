@@ -4,6 +4,8 @@ RainbowChat-Web是一套基于MobileIMSDK-Web的网页端IM系统。RainbowChat-
 
 🔥 [详细介绍](http://www.52im.net/thread-4822-1-1.html)・[运行截图](http://www.52im.net/thread-2470-1-1.html)・[运行视频](http://www.52im.net/thread-2491-1-1.html) 🔥
 
+![输入图片说明](https://foruda.gitee.com/images/1761925744972954113/cc9c9f21_15683.png "rbpw_tb_main1.png")
+
 ![输入图片说明](https://foruda.gitee.com/images/1755516019467402847/b198af35_15683.jpeg "1.jpg")
 
 ![输入图片说明](https://foruda.gitee.com/images/1755516031046059079/1a3f9b29_15683.jpeg "2.jpg")
