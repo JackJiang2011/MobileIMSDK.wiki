@@ -6,6 +6,8 @@ RainbowChat可能是市面上唯一一款同时支持TCP、UDP两种通信协议
 
 🔥 [详细介绍](http://www.52im.net/thread-19-1-1.html)・[版本日志](http://www.52im.net/thread-1217-1-1.html)・[运行截图](http://www.52im.net/thread-20-1-1.html)・[安装体验](http://www.52im.net/thread-4739-1-1.html) 🔥
 
+![输入图片说明](https://foruda.gitee.com/images/1761925508299797766/7f0e7a7e_15683.jpeg "v102_down_ios.jpg")
+
 # 2、品质说明
 
  **❶ 源自真正运营的商业产品：** RainbowChat的技术源于真实运营的商业产品。
@@ -17,7 +19,7 @@ RainbowChat为了最小化开发者2次开发时的兼容性、可读性、可�
 
 👉  **截止目前：** RainbowChat已全面深度适配最新Android系统，确保更佳的用户体验效果。
 ![输入图片说明](https://foruda.gitee.com/images/1755489821462987339/18e70fbc_15683.jpeg "1.jpg")
-
+![输入图片说明](https://foruda.gitee.com/images/1761925547394738966/7164395a_15683.jpeg "v102_ios26_device.jpg")
 
 # 3、运行演示与安装体验
 
