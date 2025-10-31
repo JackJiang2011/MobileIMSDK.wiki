@@ -4,7 +4,7 @@ RainbowTalk是一套基于开源即时通讯讯IM框架 [MobileIMSDK](https://gi
 
 🔥 [详细介绍](http://www.52im.net/thread-4822-1-1.html)・[运行截图](http://www.52im.net/thread-4824-1-1.html)・[运行视频](http://www.52im.net/thread-4846-1-1.html)・[下载体验](http://www.52im.net/thread-4825-1-1.html) 🔥
 
-![输入图片说明](https://foruda.gitee.com/images/1755503825203774486/c62d53e6_15683.jpeg "0_cover.jpg")
+![输入图片说明](https://foruda.gitee.com/images/1761925429932451861/985fc2ae_15683.jpeg?v=251031 "rainbowtalk_0.jpg")
 
 # 2、功能简介
 
